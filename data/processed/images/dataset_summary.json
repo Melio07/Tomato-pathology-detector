@@ -1,0 +1,66 @@
+{
+  "classes": {
+    "Bacterial Spot": {
+      "train": 1488,
+      "val": 319,
+      "test": 320,
+      "total": 2127
+    },
+    "Early Blight": {
+      "train": 700,
+      "val": 150,
+      "test": 150,
+      "total": 1000
+    },
+    "Healthy": {
+      "train": 1113,
+      "val": 239,
+      "test": 239,
+      "total": 1591
+    },
+    "Late Blight": {
+      "train": 1336,
+      "val": 286,
+      "test": 287,
+      "total": 1909
+    },
+    "Leaf Mold": {
+      "train": 666,
+      "val": 143,
+      "test": 143,
+      "total": 952
+    },
+    "Septoria Leaf Spot": {
+      "train": 1239,
+      "val": 266,
+      "test": 266,
+      "total": 1771
+    },
+    "Spider Mites": {
+      "train": 1173,
+      "val": 251,
+      "test": 252,
+      "total": 1676
+    },
+    "Target Spot": {
+      "train": 982,
+      "val": 211,
+      "test": 211,
+      "total": 1404
+    },
+    "Mosaic Virus": {
+      "train": 261,
+      "val": 56,
+      "test": 56,
+      "total": 373
+    },
+    "Yellow Leaf Curl Virus": {
+      "train": 2245,
+      "val": 481,
+      "test": 482,
+      "total": 3208
+    }
+  },
+  "source_dir": "C:\\Users\\USER\\Desktop\\solo-project-1\\Pathology Detector\\PlantVillage",
+  "output_dir": "C:\\Users\\USER\\Desktop\\solo-project-1\\Pathology Detector\\data\\processed\\images"
+}
